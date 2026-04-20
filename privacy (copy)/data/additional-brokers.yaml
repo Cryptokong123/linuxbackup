@@ -1,0 +1,789 @@
+# Additional Data Brokers - UK, EU, and High-Priority US
+# Sources: BADBOOL, privacy research, commercial services
+
+brokers:
+  # ===== UNITED KINGDOM =====
+  - id: 192-com-uk
+    name: 192.com
+    email: dpo@192.com
+    website: https://www.192.com
+    opt_out_url: https://www.192.com/atoz/optout/
+    region: uk
+    category: people-search
+    
+  - id: ukphonebook
+    name: UK Phonebook
+    email: support@ukphonebook.com
+    website: https://www.ukphonebook.com
+    region: uk
+    category: people-search
+    
+  - id: tracesmart-uk
+    name: TraceSmart
+    email: dpo@tracesmart.co.uk
+    website: https://www.tracesmart.co.uk
+    region: uk
+    category: background-check
+    
+  - id: findukpeople
+    name: Find UK People
+    email: privacy@findukpeople.co.uk
+    website: https://www.findukpeople.co.uk
+    region: uk
+    category: people-search
+    
+  - id: experian-uk
+    name: Experian UK
+    email: data.protection@experian.com
+    website: https://www.experian.co.uk
+    region: uk
+    category: credit-marketing
+    
+  - id: equifax-uk
+    name: Equifax UK
+    email: dataprivacy@equifax.com
+    website: https://www.equifax.co.uk
+    region: uk
+    category: credit-marketing
+
+  # ===== EUROPEAN UNION =====
+  - id: acxiom-france
+    name: Acxiom France
+    email: Datenschutz@acxiom.com
+    website: https://www.acxiom.fr
+    opt_out_url: https://www.acxiom.fr/a-propos-dacxiom/confidentialite/portail-des-droits-des-consommateurs/
+    region: eu
+    category: marketing
+    
+  - id: acxiom-germany
+    name: Acxiom Germany
+    email: Datenschutz@acxiom.com
+    website: https://www.acxiom.de
+    region: eu
+    category: marketing
+    
+  - id: acxiom-spain
+    name: Acxiom Spain
+    email: Datenschutz@acxiom.com
+    website: https://www.acxiom.es
+    opt_out_url: https://www.acxiom.es/acerca-de-acxiom/privacidad/portal-de-preferencia-del-consumidor/
+    region: eu
+    category: marketing
+    
+  - id: acxiom-italy
+    name: Acxiom Italy
+    email: Datenschutz@acxiom.com
+    website: https://www.acxiom.it
+    opt_out_url: https://www.acxiom.it/chi-siamo/privacy/portale-delle-preferenze-dei-consumatori/
+    region: eu
+    category: marketing
+    
+  - id: acxiom-austria
+    name: Acxiom Austria
+    email: Datenschutz@acxiom.com
+    website: https://www.acxiom.com
+    region: eu
+    category: marketing
+    
+  - id: acxiom-switzerland
+    name: Acxiom Switzerland
+    email: Datenschutz@acxiom.com
+    website: https://www.acxiom.com
+    region: eu
+    category: marketing
+
+  # ===== HIGH PRIORITY US BROKERS =====
+  - id: checkpeople
+    name: CheckPeople
+    email: privacy@checkpeople.com
+    website: https://www.checkpeople.com
+    opt_out_url: https://checkpeople.com/do-not-sell-info/
+    region: us
+    category: background-check
+    
+  - id: clustrmaps
+    name: ClustrMaps
+    email: privacy@clustrmaps.com
+    website: https://clustrmaps.com
+    opt_out_url: https://clustrmaps.com/bl/opt-out
+    region: us
+    category: people-search
+    
+  - id: publicdatausa
+    name: PublicDataUSA
+    email: support@publicdatausa.com
+    website: https://www.publicdatausa.com
+    opt_out_url: https://www.publicdatausa.com/remove.php
+    region: us
+    category: people-search
+    
+  - id: smartbackgroundchecks
+    name: SmartBackgroundChecks
+    email: privacy@smartbackgroundchecks.com
+    website: https://www.smartbackgroundchecks.com
+    opt_out_url: https://www.smartbackgroundchecks.com/optout
+    region: us
+    category: background-check
+    
+  - id: advancedbackgroundchecks
+    name: Advanced Background Checks
+    email: support@advancedbackgroundchecks.com
+    website: https://www.advancedbackgroundchecks.com
+    opt_out_url: https://www.advancedbackgroundchecks.com/removal
+    region: us
+    category: background-check
+    
+  - id: ancestry
+    name: Ancestry.com
+    email: privacy@ancestry.com
+    website: https://www.ancestry.com
+    region: us
+    category: genealogy
+    
+  - id: familytreenow
+    name: FamilyTreeNow
+    email: support@familytreenow.com
+    website: https://www.familytreenow.com
+    opt_out_url: https://www.familytreenow.com/optout
+    region: us
+    category: genealogy
+    
+  - id: fastpeoplesearch
+    name: FastPeopleSearch
+    email: privacy@fastpeoplesearch.com
+    website: https://www.fastpeoplesearch.com
+    opt_out_url: https://www.fastpeoplesearch.com/removal
+    region: us
+    category: people-search
+    
+  - id: usphonebook
+    name: USPhoneBook
+    email: info@usphonebook.com
+    website: https://www.usphonebook.com
+    opt_out_url: https://www.usphonebook.com/opt-out
+    region: us
+    category: people-search
+    
+  - id: archives
+    name: Archives.com
+    email: privacy@archives.com
+    website: https://www.archives.com
+    region: us
+    category: genealogy
+    
+  - id: classmates
+    name: Classmates.com
+    email: privacy@classmates.com
+    website: https://www.classmates.com
+    region: us
+    category: social
+    
+  - id: cyberbackgroundchecks
+    name: Cyber Background Checks
+    email: support@cyberbackgroundchecks.com
+    website: https://www.cyberbackgroundchecks.com
+    opt_out_url: https://www.cyberbackgroundchecks.com/removal
+    region: us
+    category: background-check
+    
+  - id: familysearch
+    name: FamilySearch
+    email: privacy@familysearch.org
+    website: https://www.familysearch.org
+    region: us
+    category: genealogy
+    
+  - id: freepeopledirectory
+    name: FreePeopleDirectory
+    email: support@freepeopledirectory.com
+    website: https://www.freepeopledirectory.com
+    region: us
+    category: people-search
+    
+  - id: infotracer
+    name: InfoTracer
+    email: support@infotracer.com
+    website: https://www.infotracer.com
+    opt_out_url: https://www.infotracer.com/optout
+    region: us
+    category: background-check
+    
+  - id: neighborreport
+    name: NeighborReport
+    email: support@neighborreport.com
+    website: https://www.neighborreport.com
+    opt_out_url: https://www.neighborreport.com/optout
+    region: us
+    category: people-search
+    
+  - id: peoplebyname
+    name: PeopleByName
+    email: support@peoplebyname.com
+    website: https://www.peoplebyname.com
+    opt_out_url: https://www.peoplebyname.com/remove
+    region: us
+    category: people-search
+    
+  - id: peoplesearchnow
+    name: PeopleSearchNow
+    email: support@peoplesearchnow.com
+    website: https://www.peoplesearchnow.com
+    opt_out_url: https://www.peoplesearchnow.com/opt-out
+    region: us
+    category: people-search
+    
+  - id: pimeyes
+    name: PimEyes
+    email: privacy@pimeyes.com
+    website: https://pimeyes.com
+    opt_out_url: https://pimeyes.com/en/opt-out
+    region: global
+    category: facial-recognition
+    
+  - id: privateeye
+    name: PrivateEye
+    email: support@privateeye.com
+    website: https://www.privateeye.com
+    opt_out_url: https://www.privateeye.com/optout
+    region: us
+    category: people-search
+    
+  - id: privaterecords
+    name: PrivateRecords
+    email: support@privaterecords.net
+    website: https://www.privaterecords.net
+    opt_out_url: https://www.privaterecords.net/static/view/optout/
+    region: us
+    category: people-search
+    
+  - id: propertyrecs
+    name: PropertyRecs
+    email: support@propertyrecs.com
+    website: https://www.propertyrecs.com
+    opt_out_url: https://www.propertyrecs.com/optout
+    region: us
+    category: property
+    
+  - id: rehold
+    name: Rehold
+    email: support@rehold.com
+    website: https://rehold.com
+    opt_out_url: https://rehold.com/optout
+    region: us
+    category: property
+    
+  - id: searchbug
+    name: Searchbug
+    email: support@searchbug.com
+    website: https://www.searchbug.com
+    region: us
+    category: people-search
+    
+  - id: searchpeoplefree
+    name: SearchPeopleFree
+    email: support@searchpeoplefree.com
+    website: https://www.searchpeoplefree.com
+    opt_out_url: https://www.searchpeoplefree.com/opt-out
+    region: us
+    category: people-search
+    
+  - id: searchquarry
+    name: SearchQuarry
+    email: support@searchquarry.com
+    website: https://www.searchquarry.com
+    opt_out_url: https://www.searchquarry.com/opt-out
+    region: us
+    category: people-search
+    
+  - id: socialcatfish
+    name: Social Catfish
+    email: support@socialcatfish.com
+    website: https://socialcatfish.com
+    opt_out_url: https://socialcatfish.com/opt-out/
+    region: us
+    category: people-search
+    
+  - id: spyfly
+    name: SpyFly
+    email: support@spyfly.com
+    website: https://www.spyfly.com
+    opt_out_url: https://www.spyfly.com/optout
+    region: us
+    category: background-check
+    
+  - id: truepeoplesearch-com
+    name: TruePeopleSearch.com
+    email: contact@truepeoplesearch.com
+    website: https://www.truepeoplesearch.com
+    opt_out_url: https://www.truepeoplesearch.com/removal
+    region: us
+    category: people-search
+    
+  - id: truepeoplesearch-net
+    name: TruePeopleSearch.net
+    email: support@truepeoplesearch.net
+    website: https://truepeoplesearch.net
+    opt_out_url: https://truepeoplesearch.net/optout
+    region: us
+    category: people-search
+    
+  - id: usphonebook-united
+    name: United States Phone Book
+    email: support@unitedstatesphonebook.com
+    website: https://www.unitedstatesphonebook.com
+    region: us
+    category: people-search
+    
+  - id: unmask
+    name: UnMask
+    email: support@unmask.com
+    website: https://www.unmask.com
+    opt_out_url: https://www.unmask.com/opt-out/
+    region: us
+    category: people-search
+    
+  - id: usapeoplesearch
+    name: USA People Search
+    email: support@usa-people-search.com
+    website: https://www.usa-people-search.com
+    opt_out_url: https://www.usa-people-search.com/manage/
+    region: us
+    category: people-search
+    
+  - id: usa-official
+    name: USA-Official
+    email: support@usa-official.com
+    website: https://www.usa-official.com
+    opt_out_url: https://www.usa-official.com/opt-out
+    region: us
+    category: people-search
+    
+  - id: veripages
+    name: Veripages
+    email: support@veripages.com
+    website: https://www.veripages.com
+    opt_out_url: https://www.veripages.com/optout
+    region: us
+    category: people-search
+    
+  - id: voterrecords
+    name: VoterRecords
+    email: support@voterrecords.com
+    website: https://www.voterrecords.com
+    opt_out_url: https://www.voterrecords.com/optout
+    region: us
+    category: public-records
+    
+  - id: zoominfo
+    name: ZoomInfo
+    email: privacy@zoominfo.com
+    website: https://www.zoominfo.com
+    opt_out_url: https://www.zoominfo.com/about-zoominfo/privacy-center
+    region: us
+    category: business
+
+  # ===== ADDITIONAL UK BROKERS =====
+  - id: peopletraceuk
+    name: People Trace UK
+    email: info@peopletraceuk.com
+    website: https://www.peopletraceuk.com
+    region: uk
+    category: people-search
+    
+  - id: findermonkey-uk
+    name: Finder Monkey
+    email: info@findermonkey.co.uk
+    website: https://www.findermonkey.co.uk
+    region: uk
+    category: people-search
+    
+  - id: peopleuk
+    name: People UK
+    email: info@peopleuk.com
+    website: https://www.peopleuk.com
+    region: uk
+    category: people-search
+    
+  - id: findukpeople-com
+    name: Find UK People
+    email: info@findukpeople.com
+    website: https://www.findukpeople.com
+    region: uk
+    category: people-search
+    
+  - id: peoplefinderukfree
+    name: People Finder UK Free
+    email: support@peoplefinderukfree.com
+    website: https://peoplefinderukfree.com
+    region: uk
+    category: people-search
+    
+  - id: yell-uk
+    name: Yell.com
+    email: privacy@yell.com
+    website: https://www.yell.com
+    region: uk
+    category: business-directory
+    
+  - id: bt-phonebook
+    name: BT Phone Book
+    email: bt.privacy@bt.com
+    website: https://www.bt.com
+    region: uk
+    category: phone-directory
+    
+  - id: 118-uk
+    name: 118 Directory Enquiries
+    email: privacy@118.com
+    website: https://www.118.com
+    region: uk
+    category: phone-directory
+    
+  - id: publicinsights-uk
+    name: Public Insights UK
+    email: privacy@publicinsights.uk
+    website: https://publicinsights.uk
+    region: uk
+    category: public-records
+    
+  - id: freeelectoralrollsearch
+    name: Free Electoral Roll Search
+    email: info@freeelectoralrollsearch.com
+    website: http://www.freeelectoralrollsearch.com
+    region: uk
+    category: electoral-roll
+    
+  - id: callcredit-uk
+    name: CallCredit (TransUnion UK)
+    email: dpo@transunion.co.uk
+    website: https://www.transunion.co.uk
+    region: uk
+    category: credit-marketing
+    
+  - id: gbgroup-uk
+    name: GB Group
+    email: privacy@gbgplc.com
+    website: https://www.gbgplc.com
+    region: uk
+    category: identity-verification
+
+  # ===== GERMANY BROKERS =====
+  - id: telefonbuch-de
+    name: Das Telefonbuch
+    email: datenschutz@dastelefonbuch.de
+    website: https://www.dastelefonbuch.de
+    region: eu
+    category: phone-directory
+    
+  - id: dasoertliche-de
+    name: Das Örtliche
+    email: datenschutz@dasoertliche.de
+    website: https://www.dasoertliche.de
+    region: eu
+    category: phone-directory
+    
+  - id: whitepages-de
+    name: Whitepages Germany
+    email: datenschutz@whitepages.de
+    website: https://whitepages.de
+    region: eu
+    category: people-search
+    
+  - id: klicktel-de
+    name: Klicktel
+    email: datenschutz@klicktel.de
+    website: https://www.klicktel.de
+    region: eu
+    category: phone-directory
+    
+  - id: gelbeseiten-de
+    name: Gelbe Seiten
+    email: datenschutz@gelbeseiten.de
+    website: https://www.gelbeseiten.de
+    region: eu
+    category: business-directory
+    
+  - id: schufa-de
+    name: SCHUFA
+    email: datenschutz@schufa.de
+    website: https://www.schufa.de
+    region: eu
+    category: credit-bureau
+    
+  - id: creditreform-de
+    name: Creditreform
+    email: datenschutz@creditreform.de
+    website: https://www.creditreform.de
+    region: eu
+    category: credit-bureau
+
+  # ===== FRANCE BROKERS =====
+  - id: pagesjaunes-fr
+    name: Pages Jaunes
+    email: dpo@pagesjaunes.fr
+    website: https://www.pagesjaunes.fr
+    region: eu
+    category: business-directory
+    
+  - id: 118712-fr
+    name: 118 712
+    email: dpo@118712.fr
+    website: https://www.118712.fr
+    region: eu
+    category: phone-directory
+    
+  - id: whitepages-fr
+    name: Whitepages France
+    email: dpo@whitepages.fr
+    website: https://whitepages.fr
+    region: eu
+    category: people-search
+    
+  - id: infobel-fr
+    name: Infobel France
+    email: privacy@infobel.com
+    website: https://www.infobel.com/fr
+    region: eu
+    category: phone-directory
+    
+  - id: societe-fr
+    name: Société.com
+    email: dpo@societe.com
+    website: https://www.societe.com
+    region: eu
+    category: business-data
+    
+  - id: verif-fr
+    name: Verif.com
+    email: dpo@verif.com
+    website: https://www.verif.com
+    region: eu
+    category: business-data
+
+  # ===== SPAIN BROKERS =====
+  - id: paginasamarillas-es
+    name: Páginas Amarillas
+    email: dpo@paginasamarillas.es
+    website: https://www.paginasamarillas.es
+    region: eu
+    category: business-directory
+    
+  - id: 11888-es
+    name: "11888"
+    email: dpo@11888.es
+    website: https://www.11888.es
+    region: eu
+    category: phone-directory
+    
+  - id: infobel-es
+    name: Infobel Spain
+    email: privacy@infobel.com
+    website: https://www.infobel.com/es
+    region: eu
+    category: phone-directory
+    
+  - id: axesor-es
+    name: Axesor
+    email: dpo@axesor.es
+    website: https://www.axesor.es
+    region: eu
+    category: credit-bureau
+
+  # ===== ITALY BROKERS =====
+  - id: paginebianche-it
+    name: Pagine Bianche
+    email: privacy@paginebianche.it
+    website: https://www.paginebianche.it
+    region: eu
+    category: phone-directory
+    
+  - id: paginegialle-it
+    name: Pagine Gialle
+    email: privacy@paginegialle.it
+    website: https://www.paginegialle.it
+    region: eu
+    category: business-directory
+    
+  - id: infobel-it
+    name: Infobel Italy
+    email: privacy@infobel.com
+    website: https://www.infobel.com/it
+    region: eu
+    category: phone-directory
+    
+  - id: cerved-it
+    name: Cerved
+    email: privacy@cerved.com
+    website: https://www.cerved.com
+    region: eu
+    category: credit-bureau
+
+  # ===== NETHERLANDS BROKERS =====
+  - id: detelefoongids-nl
+    name: De Telefoongids
+    email: privacy@detelefoongids.nl
+    website: https://www.detelefoongids.nl
+    region: eu
+    category: phone-directory
+    
+  - id: 1888-nl
+    name: 1888.nl
+    email: privacy@1888.nl
+    website: https://www.1888.nl
+    region: eu
+    category: phone-directory
+    
+  - id: infobel-nl
+    name: Infobel Netherlands
+    email: privacy@infobel.com
+    website: https://www.infobel.com/nl
+    region: eu
+    category: phone-directory
+    
+  - id: kvk-nl
+    name: KVK (Kamer van Koophandel)
+    email: privacy@kvk.nl
+    website: https://www.kvk.nl
+    region: eu
+    category: business-registry
+
+  # ===== BELGIUM BROKERS =====
+  - id: 1207-be
+    name: 1207.be
+    email: privacy@1207.be
+    website: https://www.1207.be
+    region: eu
+    category: phone-directory
+    
+  - id: infobel-be
+    name: Infobel Belgium
+    email: privacy@infobel.com
+    website: https://www.infobel.com/be
+    region: eu
+    category: phone-directory
+    
+  - id: goudengids-be
+    name: Gouden Gids
+    email: privacy@goudengids.be
+    website: https://www.goudengids.be
+    region: eu
+    category: business-directory
+
+  # ===== SWEDEN BROKERS =====
+  - id: eniro-se
+    name: Eniro
+    email: dataskydd@eniro.com
+    website: https://www.eniro.se
+    region: eu
+    category: phone-directory
+    
+  - id: hitta-se
+    name: Hitta.se
+    email: dataskydd@hitta.se
+    website: https://www.hitta.se
+    region: eu
+    category: people-search
+    
+  - id: ratsit-se
+    name: Ratsit
+    email: dataskydd@ratsit.se
+    website: https://www.ratsit.se
+    region: eu
+    category: people-search
+    
+  - id: merinfo-se
+    name: Merinfo
+    email: dataskydd@merinfo.se
+    website: https://www.merinfo.se
+    region: eu
+    category: business-data
+
+  # ===== POLAND BROKERS =====
+  - id: panoramafirm-pl
+    name: Panorama Firm
+    email: iod@panoramafirm.pl
+    website: https://www.panoramafirm.pl
+    region: eu
+    category: business-directory
+    
+  - id: infobel-pl
+    name: Infobel Poland
+    email: privacy@infobel.com
+    website: https://www.infobel.com/pl
+    region: eu
+    category: phone-directory
+
+  # ===== IRELAND BROKERS =====
+  - id: goldenpages-ie
+    name: Golden Pages
+    email: dpo@goldenpages.ie
+    website: https://www.goldenpages.ie
+    region: eu
+    category: business-directory
+    
+  - id: 11890-ie
+    name: 11890.ie
+    email: privacy@11890.ie
+    website: https://www.11890.ie
+    region: eu
+    category: phone-directory
+
+  # ===== PORTUGAL BROKERS =====
+  - id: paginasamarelas-pt
+    name: Páginas Amarelas Portugal
+    email: dpo@paginasamarelas.pt
+    website: https://www.paginasamarelas.pt
+    region: eu
+    category: business-directory
+    
+  - id: infobel-pt
+    name: Infobel Portugal
+    email: privacy@infobel.com
+    website: https://www.infobel.com/pt
+    region: eu
+    category: phone-directory
+
+  # ===== DENMARK BROKERS =====
+  - id: krak-dk
+    name: Krak
+    email: databeskyttelse@krak.dk
+    website: https://www.krak.dk
+    region: eu
+    category: phone-directory
+    
+  - id: degulesider-dk
+    name: De Gule Sider
+    email: databeskyttelse@degulesider.dk
+    website: https://www.degulesider.dk
+    region: eu
+    category: business-directory
+
+  # ===== NORWAY BROKERS =====
+  - id: 1881-no
+    name: 1881.no
+    email: personvern@1881.no
+    website: https://www.1881.no
+    region: eu
+    category: phone-directory
+    
+  - id: gulesider-no
+    name: Gule Sider
+    email: personvern@gulesider.no
+    website: https://www.gulesider.no
+    region: eu
+    category: business-directory
+
+  # ===== FINLAND BROKERS =====
+  - id: fonecta-fi
+    name: Fonecta
+    email: tietosuoja@fonecta.fi
+    website: https://www.fonecta.fi
+    region: eu
+    category: phone-directory
+    
+  - id: eniro-fi
+    name: Eniro Finland
+    email: dataskydd@eniro.com
+    website: https://www.eniro.fi
+    region: eu
+    category: phone-directory

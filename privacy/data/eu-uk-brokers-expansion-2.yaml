@@ -1,0 +1,1170 @@
+brokers:
+  # ============================================
+  # UNITED KINGDOM - Additional Brokers
+  # ============================================
+  
+  # UK Financial Services
+  - name: "Experian CreditExpert"
+    region: "UK"
+    type: "Credit Bureau"
+    email: "consumer.helpdesk@uk.experian.com"
+    optOutUrl: "https://www.experian.co.uk/consumer/contact-us/index.html"
+    templateType: "GDPR"
+  
+  - name: "Noddle (Credit Karma UK)"
+    region: "UK"
+    type: "Credit Bureau"
+    email: "help@creditkarma.co.uk"
+    optOutUrl: "https://www.creditkarma.co.uk/help"
+    templateType: "GDPR"
+  
+  - name: "CheckMyFile"
+    region: "UK"
+    type: "Credit Bureau"
+    email: "help@checkmyfile.com"
+    optOutUrl: "https://www.checkmyfile.com/contact.htm"
+    templateType: "GDPR"
+  
+  - name: "Credit Angel"
+    region: "UK"
+    type: "Credit Bureau"
+    email: "support@creditangel.co.uk"
+    optOutUrl: "https://www.creditangel.co.uk/contact"
+    templateType: "GDPR"
+  
+  # UK Marketing & Data Brokers
+  - name: "Callcredit Information Group"
+    region: "UK"
+    type: "Marketing"
+    email: "data.protection@transunion.co.uk"
+    optOutUrl: "https://www.transunion.co.uk/legal/privacy-centre"
+    templateType: "GDPR"
+  
+  - name: "CACI Limited"
+    region: "UK"
+    type: "Marketing"
+    email: "data.protection@caci.co.uk"
+    optOutUrl: "https://www.caci.co.uk/contact"
+    templateType: "GDPR"
+  
+  - name: "Claritas UK"
+    region: "UK"
+    type: "Marketing"
+    email: "privacy@claritas.com"
+    optOutUrl: "https://www.claritas.com/privacy"
+    templateType: "GDPR"
+  
+  - name: "Equifax Marketing Solutions UK"
+    region: "UK"
+    type: "Marketing"
+    email: "marketing.solutions@equifax.com"
+    optOutUrl: "https://www.equifax.co.uk/contact"
+    templateType: "GDPR"
+
+  - name: "Mosaic UK (Experian)"
+    region: "UK"
+    type: "Marketing"
+    email: "mosaic@experian.com"
+    optOutUrl: "https://www.experian.co.uk/marketing-services"
+    templateType: "GDPR"
+  
+  - name: "Loqate (GBG)"
+    region: "UK"
+    type: "Data Verification"
+    email: "privacy@loqate.com"
+    optOutUrl: "https://www.loqate.com/privacy"
+    templateType: "GDPR"
+  
+  - name: "192 Business"
+    region: "UK"
+    type: "Directory"
+    email: "support@192.com"
+    optOutUrl: "https://www.192.com/atoz/business"
+    templateType: "GDPR"
+  
+  # UK Property & Real Estate
+  - name: "PropertyData"
+    region: "UK"
+    type: "Property"
+    email: "hello@propertydata.co.uk"
+    optOutUrl: "https://propertydata.co.uk/contact"
+    templateType: "GDPR"
+  
+  - name: "Nethouseprices"
+    region: "UK"
+    type: "Property"
+    email: "info@nethouseprices.com"
+    optOutUrl: "https://www.nethouseprices.com/contact"
+    templateType: "GDPR"
+  
+  - name: "Mouseprice"
+    region: "UK"
+    type: "Property"
+    email: "support@mouseprice.com"
+    optOutUrl: "https://www.mouseprice.com/contact"
+    templateType: "GDPR"
+  
+  - name: "Home.co.uk"
+    region: "UK"
+    type: "Property"
+    email: "info@home.co.uk"
+    optOutUrl: "https://www.home.co.uk/contact"
+    templateType: "GDPR"
+  
+  # UK Recruitment
+  - name: "Jobsite"
+    region: "UK"
+    type: "Recruitment"
+    email: "privacy@jobsite.co.uk"
+    optOutUrl: "https://www.jobsite.co.uk/privacy"
+    templateType: "GDPR"
+  
+  - name: "Fish4Jobs"
+    region: "UK"
+    type: "Recruitment"
+    email: "help@fish4.co.uk"
+    optOutUrl: "https://www.fish4.co.uk/jobs"
+    templateType: "GDPR"
+  
+  - name: "Gumtree Jobs UK"
+    region: "UK"
+    type: "Recruitment"
+    email: "privacy@gumtree.com"
+    optOutUrl: "https://www.gumtree.com/privacy-policy"
+    templateType: "GDPR"
+  
+  - name: "Totaljobs Network"
+    region: "UK"
+    type: "Recruitment"
+    email: "privacy@totaljobs.com"
+    optOutUrl: "https://www.totaljobs.com/privacy"
+    templateType: "GDPR"
+
+  # UK People Search & Background Checks
+  - name: "192 People Finder"
+    region: "UK"
+    type: "People Search"
+    email: "support@192.com"
+    optOutUrl: "https://www.192.com/people"
+    templateType: "GDPR"
+  
+  - name: "UK People Search"
+    region: "UK"
+    type: "People Search"
+    email: "info@ukpeoplesearch.com"
+    optOutUrl: "https://www.ukpeoplesearch.com/contact"
+    templateType: "GDPR"
+  
+  - name: "Find UK People"
+    region: "UK"
+    type: "People Search"
+    email: "contact@findukpeople.co.uk"
+    optOutUrl: "https://www.findukpeople.co.uk/privacy"
+    templateType: "GDPR"
+  
+  - name: "UK Background Checks"
+    region: "UK"
+    type: "Background Check"
+    email: "info@ukbackgroundchecks.com"
+    optOutUrl: "https://www.ukbackgroundchecks.com/contact"
+    templateType: "GDPR"
+  
+  - name: "Disclosure Scotland"
+    region: "UK"
+    type: "Background Check"
+    email: "info@disclosurescotland.co.uk"
+    optOutUrl: "https://www.mygov.scot/disclosure-types"
+    templateType: "GDPR"
+  
+  - name: "AccessNI"
+    region: "UK"
+    type: "Background Check"
+    email: "accessni@ani.x.gsi.gov.uk"
+    optOutUrl: "https://www.nidirect.gov.uk/accessni"
+    templateType: "GDPR"
+  
+  # UK Retail & Loyalty
+  - name: "Argos Nectar"
+    region: "UK"
+    type: "Loyalty Program"
+    email: "customer.services@argos.co.uk"
+    optOutUrl: "https://www.argos.co.uk/help/privacy-policy"
+    templateType: "GDPR"
+  
+  - name: "Waitrose MyWaitrose"
+    region: "UK"
+    type: "Loyalty Program"
+    email: "customer_care@waitrose.co.uk"
+    optOutUrl: "https://www.waitrose.com/ecom/help-information/privacy-policy"
+    templateType: "GDPR"
+  
+  - name: "Iceland Bonus Card"
+    region: "UK"
+    type: "Loyalty Program"
+    email: "customer.care@iceland.co.uk"
+    optOutUrl: "https://www.iceland.co.uk/privacy-policy"
+    templateType: "GDPR"
+  
+  - name: "Superdrug Beautycard"
+    region: "UK"
+    type: "Loyalty Program"
+    email: "customer.services@superdrug.com"
+    optOutUrl: "https://www.superdrug.com/privacy-policy"
+    templateType: "GDPR"
+
+  # ============================================
+  # GERMANY - Additional Brokers
+  # ============================================
+  
+  - name: "Creditreform Boniversum"
+    region: "EU"
+    type: "Credit Bureau"
+    email: "datenschutz@boniversum.de"
+    optOutUrl: "https://www.boniversum.de/datenschutz"
+    templateType: "GDPR"
+  
+  - name: "Arvato Infoscore"
+    region: "EU"
+    type: "Credit Bureau"
+    email: "datenschutz@arvato-infoscore.de"
+    optOutUrl: "https://finance.arvato.com/de/datenschutz.html"
+    templateType: "GDPR"
+  
+  - name: "Deltavista"
+    region: "EU"
+    type: "Credit Bureau"
+    email: "info@deltavista.de"
+    optOutUrl: "https://www.deltavista.de/kontakt"
+    templateType: "GDPR"
+  
+  - name: "Creditreform Wirtschaftsauskunfteien"
+    region: "EU"
+    type: "Business Information"
+    email: "datenschutz@creditreform.de"
+    optOutUrl: "https://www.creditreform.de/datenschutz"
+    templateType: "GDPR"
+  
+  - name: "Bisnode D&B Deutschland"
+    region: "EU"
+    type: "Business Information"
+    email: "datenschutz@bisnode.de"
+    optOutUrl: "https://www.bisnode.de/datenschutz"
+    templateType: "GDPR"
+  
+  - name: "Creditreform Rating"
+    region: "EU"
+    type: "Credit Rating"
+    email: "info@creditreform-rating.de"
+    optOutUrl: "https://www.creditreform-rating.de/kontakt"
+    templateType: "GDPR"
+  
+  - name: "Verband der Vereine Creditreform"
+    region: "EU"
+    type: "Credit Bureau"
+    email: "datenschutz@creditreform.de"
+    optOutUrl: "https://www.creditreform.de"
+    templateType: "GDPR"
+  
+  - name: "Regis24"
+    region: "EU"
+    type: "Business Information"
+    email: "info@regis24.de"
+    optOutUrl: "https://www.regis24.de/kontakt"
+    templateType: "GDPR"
+  
+  - name: "Unternehmensregister"
+    region: "EU"
+    type: "Business Registry"
+    email: "info@unternehmensregister.de"
+    optOutUrl: "https://www.unternehmensregister.de/kontakt"
+    templateType: "GDPR"
+  
+  - name: "Handelsregister Online"
+    region: "EU"
+    type: "Business Registry"
+    email: "service@handelsregister.de"
+    optOutUrl: "https://www.handelsregister.de"
+    templateType: "GDPR"
+
+  - name: "Meinestadt.de"
+    region: "EU"
+    type: "Directory"
+    email: "datenschutz@meinestadt.de"
+    optOutUrl: "https://www.meinestadt.de/datenschutz"
+    templateType: "GDPR"
+  
+  - name: "Marktplatz-Mittelstand.de"
+    region: "EU"
+    type: "Business Directory"
+    email: "info@marktplatz-mittelstand.de"
+    optOutUrl: "https://www.marktplatz-mittelstand.de/kontakt"
+    templateType: "GDPR"
+  
+  - name: "WerLiefertWas"
+    region: "EU"
+    type: "Business Directory"
+    email: "service@wlw.de"
+    optOutUrl: "https://www.wlw.de/de/kontakt"
+    templateType: "GDPR"
+  
+  - name: "Gelbe Seiten Marketing"
+    region: "EU"
+    type: "Marketing"
+    email: "datenschutz@gelbseiten-marketing.de"
+    optOutUrl: "https://www.gelbeseiten.de/datenschutz"
+    templateType: "GDPR"
+  
+  - name: "Kaufda"
+    region: "EU"
+    type: "Marketing"
+    email: "datenschutz@kaufda.de"
+    optOutUrl: "https://www.kaufda.de/datenschutz"
+    templateType: "GDPR"
+  
+  - name: "Marktjagd"
+    region: "EU"
+    type: "Marketing"
+    email: "info@marktjagd.com"
+    optOutUrl: "https://www.marktjagd.com/kontakt"
+    templateType: "GDPR"
+  
+  # ============================================
+  # FRANCE - Additional Brokers
+  # ============================================
+  
+  - name: "Banque de France - FCC"
+    region: "EU"
+    type: "Credit Bureau"
+    email: "protection.donnees@banque-france.fr"
+    optOutUrl: "https://www.banque-france.fr/protection-donnees"
+    templateType: "GDPR"
+  
+  - name: "Crédit Agricole Consumer Finance"
+    region: "EU"
+    type: "Credit Bureau"
+    email: "dpo@ca-cf.fr"
+    optOutUrl: "https://www.ca-cf.fr/protection-donnees"
+    templateType: "GDPR"
+  
+  - name: "Cofidis"
+    region: "EU"
+    type: "Credit Bureau"
+    email: "dpo@cofidis.fr"
+    optOutUrl: "https://www.cofidis.fr/donnees-personnelles"
+    templateType: "GDPR"
+  
+  - name: "Cetelem"
+    region: "EU"
+    type: "Credit Bureau"
+    email: "dpo@cetelem.fr"
+    optOutUrl: "https://www.cetelem.fr/vie-privee"
+    templateType: "GDPR"
+
+  - name: "Sofinco"
+    region: "EU"
+    type: "Credit Bureau"
+    email: "dpo@sofinco.fr"
+    optOutUrl: "https://www.sofinco.fr/donnees-personnelles"
+    templateType: "GDPR"
+  
+  - name: "Ellisphere (Creditsafe France)"
+    region: "EU"
+    type: "Business Information"
+    email: "dpo@ellisphere.fr"
+    optOutUrl: "https://www.ellisphere.fr/donnees-personnelles"
+    templateType: "GDPR"
+  
+  - name: "Euler Hermes"
+    region: "EU"
+    type: "Credit Insurance"
+    email: "dpo.france@eulerhermes.com"
+    optOutUrl: "https://www.eulerhermes.fr/donnees-personnelles"
+    templateType: "GDPR"
+  
+  - name: "Atradius France"
+    region: "EU"
+    type: "Credit Insurance"
+    email: "dpo.france@atradius.com"
+    optOutUrl: "https://atradius.fr/donnees-personnelles"
+    templateType: "GDPR"
+  
+  - name: "Pappers"
+    region: "EU"
+    type: "Business Information"
+    email: "contact@pappers.fr"
+    optOutUrl: "https://www.pappers.fr/contact"
+    templateType: "GDPR"
+  
+  - name: "Manageo"
+    region: "EU"
+    type: "Business Information"
+    email: "contact@manageo.fr"
+    optOutUrl: "https://www.manageo.fr/contact"
+    templateType: "GDPR"
+  
+  - name: "Corporama"
+    region: "EU"
+    type: "Business Information"
+    email: "contact@corporama.com"
+    optOutUrl: "https://www.corporama.com/contact"
+    templateType: "GDPR"
+  
+  - name: "Societe.ninja"
+    region: "EU"
+    type: "Business Information"
+    email: "contact@societe.ninja"
+    optOutUrl: "https://societe.ninja/contact"
+    templateType: "GDPR"
+  
+  - name: "Kelkoo"
+    region: "EU"
+    type: "Price Comparison"
+    email: "dpo@kelkoo.com"
+    optOutUrl: "https://www.kelkoo.fr/vie-privee"
+    templateType: "GDPR"
+  
+  - name: "LeGuide.com"
+    region: "EU"
+    type: "Price Comparison"
+    email: "dpo@leguide.com"
+    optOutUrl: "https://www.leguide.com/vie-privee"
+    templateType: "GDPR"
+
+  # ============================================
+  # SPAIN - Additional Brokers
+  # ============================================
+  
+  - name: "ASNEF-EQUIFAX"
+    region: "EU"
+    type: "Credit Bureau"
+    email: "dpo@asnef.com"
+    optOutUrl: "https://www.asnef.com/proteccion-datos"
+    templateType: "GDPR"
+  
+  - name: "Badexcug"
+    region: "EU"
+    type: "Credit Bureau"
+    email: "info@badexcug.com"
+    optOutUrl: "https://www.badexcug.com/contacto"
+    templateType: "GDPR"
+  
+  - name: "RAI (Registro de Aceptaciones Impagadas)"
+    region: "EU"
+    type: "Credit Bureau"
+    email: "info@rai.es"
+    optOutUrl: "https://www.rai.es/contacto"
+    templateType: "GDPR"
+  
+  - name: "Equifax Iberica"
+    region: "EU"
+    type: "Credit Bureau"
+    email: "dpo@equifax.es"
+    optOutUrl: "https://www.equifax.es/proteccion-datos"
+    templateType: "GDPR"
+  
+  - name: "Experian Bureau de Credito"
+    region: "EU"
+    type: "Credit Bureau"
+    email: "dpo.spain@experian.com"
+    optOutUrl: "https://www.experian.es/proteccion-datos"
+    templateType: "GDPR"
+  
+  - name: "CIRBE (Banco de España)"
+    region: "EU"
+    type: "Credit Registry"
+    email: "protecciondatos@bde.es"
+    optOutUrl: "https://www.bde.es/proteccion-datos"
+    templateType: "GDPR"
+  
+  - name: "Informa D&B España"
+    region: "EU"
+    type: "Business Information"
+    email: "dpo@informa.es"
+    optOutUrl: "https://www.informa.es/proteccion-datos"
+    templateType: "GDPR"
+  
+  - name: "Iberinform"
+    region: "EU"
+    type: "Business Information"
+    email: "dpo@iberinform.es"
+    optOutUrl: "https://www.iberinform.es/proteccion-datos"
+    templateType: "GDPR"
+  
+  - name: "CESCE"
+    region: "EU"
+    type: "Credit Insurance"
+    email: "dpo@cesce.es"
+    optOutUrl: "https://www.cesce.es/proteccion-datos"
+    templateType: "GDPR"
+  
+  - name: "Credito y Caucion"
+    region: "EU"
+    type: "Credit Insurance"
+    email: "dpo@creditoycaucion.es"
+    optOutUrl: "https://www.creditoycaucion.es/proteccion-datos"
+    templateType: "GDPR"
+
+  - name: "QDQ Media España"
+    region: "EU"
+    type: "Directory"
+    email: "dpo@qdqmedia.com"
+    optOutUrl: "https://www.qdq.com/proteccion-datos"
+    templateType: "GDPR"
+  
+  - name: "Páginas Amarillas Online"
+    region: "EU"
+    type: "Directory"
+    email: "dpo@paginasamarillas.es"
+    optOutUrl: "https://www.paginasamarillas.es/proteccion-datos"
+    templateType: "GDPR"
+  
+  # ============================================
+  # ITALY - Additional Brokers
+  # ============================================
+  
+  - name: "CRIF SpA"
+    region: "EU"
+    type: "Credit Bureau"
+    email: "privacy@crif.com"
+    optOutUrl: "https://www.crif.it/privacy"
+    templateType: "GDPR"
+  
+  - name: "Experian Italia"
+    region: "EU"
+    type: "Credit Bureau"
+    email: "privacy.italy@experian.com"
+    optOutUrl: "https://www.experian.it/privacy"
+    templateType: "GDPR"
+  
+  - name: "CTCU (Centrale dei Rischi Finanziari)"
+    region: "EU"
+    type: "Credit Bureau"
+    email: "privacy@ctcu.it"
+    optOutUrl: "https://www.ctcu.it/privacy"
+    templateType: "GDPR"
+  
+  - name: "Cerved Group"
+    region: "EU"
+    type: "Business Information"
+    email: "privacy@cerved.com"
+    optOutUrl: "https://www.cerved.com/privacy"
+    templateType: "GDPR"
+  
+  - name: "Cerved Credit Management"
+    region: "EU"
+    type: "Credit Management"
+    email: "privacy@cervedcreditmanagement.com"
+    optOutUrl: "https://www.cervedcreditmanagement.com/privacy"
+    templateType: "GDPR"
+  
+  - name: "Modefinance"
+    region: "EU"
+    type: "Credit Rating"
+    email: "privacy@modefinance.com"
+    optOutUrl: "https://www.modefinance.com/privacy"
+    templateType: "GDPR"
+  
+  - name: "Atradius Italia"
+    region: "EU"
+    type: "Credit Insurance"
+    email: "privacy.italy@atradius.com"
+    optOutUrl: "https://atradius.it/privacy"
+    templateType: "GDPR"
+  
+  - name: "SACE"
+    region: "EU"
+    type: "Credit Insurance"
+    email: "privacy@sace.it"
+    optOutUrl: "https://www.sace.it/privacy"
+    templateType: "GDPR"
+
+  - name: "Pagine Gialle Italia"
+    region: "EU"
+    type: "Directory"
+    email: "privacy@paginegialle.it"
+    optOutUrl: "https://www.paginegialle.it/privacy"
+    templateType: "GDPR"
+  
+  - name: "PagineGialle Casa"
+    region: "EU"
+    type: "Property"
+    email: "privacy@paginegiallecasa.it"
+    optOutUrl: "https://www.paginegiallecasa.it/privacy"
+    templateType: "GDPR"
+  
+  # ============================================
+  # NETHERLANDS - Additional Brokers
+  # ============================================
+  
+  - name: "BKR (Bureau Krediet Registratie)"
+    region: "EU"
+    type: "Credit Bureau"
+    email: "privacy@bkr.nl"
+    optOutUrl: "https://www.bkr.nl/privacy"
+    templateType: "GDPR"
+  
+  - name: "Experian Nederland"
+    region: "EU"
+    type: "Credit Bureau"
+    email: "privacy.netherlands@experian.com"
+    optOutUrl: "https://www.experian.nl/privacy"
+    templateType: "GDPR"
+  
+  - name: "Equifax Nederland"
+    region: "EU"
+    type: "Credit Bureau"
+    email: "privacy@equifax.nl"
+    optOutUrl: "https://www.equifax.nl/privacy"
+    templateType: "GDPR"
+  
+  - name: "Focum BKR"
+    region: "EU"
+    type: "Credit Bureau"
+    email: "info@focum.nl"
+    optOutUrl: "https://www.focum.nl/contact"
+    templateType: "GDPR"
+  
+  - name: "Graydon Nederland"
+    region: "EU"
+    type: "Business Information"
+    email: "privacy@graydon.nl"
+    optOutUrl: "https://www.graydon.nl/privacy"
+    templateType: "GDPR"
+  
+  - name: "Creditsafe Nederland"
+    region: "EU"
+    type: "Business Information"
+    email: "privacy@creditsafe.nl"
+    optOutUrl: "https://www.creditsafe.nl/privacy"
+    templateType: "GDPR"
+  
+  - name: "Altares Dun & Bradstreet Nederland"
+    region: "EU"
+    type: "Business Information"
+    email: "privacy@altares.nl"
+    optOutUrl: "https://www.altares.nl/privacy"
+    templateType: "GDPR"
+  
+  - name: "Bedrijveninformatie.nl"
+    region: "EU"
+    type: "Business Information"
+    email: "info@bedrijveninformatie.nl"
+    optOutUrl: "https://www.bedrijveninformatie.nl/contact"
+    templateType: "GDPR"
+
+  - name: "Detailhandel.info"
+    region: "EU"
+    type: "Business Directory"
+    email: "info@detailhandel.info"
+    optOutUrl: "https://www.detailhandel.info/contact"
+    templateType: "GDPR"
+  
+  # ============================================
+  # SWEDEN - Additional Brokers
+  # ============================================
+  
+  - name: "UC AB (Upplysningscentralen)"
+    region: "EU"
+    type: "Credit Bureau"
+    email: "dataskydd@uc.se"
+    optOutUrl: "https://www.uc.se/dataskydd"
+    templateType: "GDPR"
+  
+  - name: "Creditsafe Sverige"
+    region: "EU"
+    type: "Business Information"
+    email: "dataskydd@creditsafe.se"
+    optOutUrl: "https://www.creditsafe.se/dataskydd"
+    templateType: "GDPR"
+  
+  - name: "Bisnode Sverige"
+    region: "EU"
+    type: "Business Information"
+    email: "dataskydd@bisnode.se"
+    optOutUrl: "https://www.bisnode.se/dataskydd"
+    templateType: "GDPR"
+  
+  - name: "Soliditet"
+    region: "EU"
+    type: "Business Information"
+    email: "dataskydd@soliditet.se"
+    optOutUrl: "https://www.soliditet.se/dataskydd"
+    templateType: "GDPR"
+  
+  - name: "Allabolag.se"
+    region: "EU"
+    type: "Business Directory"
+    email: "dataskydd@allabolag.se"
+    optOutUrl: "https://www.allabolag.se/dataskydd"
+    templateType: "GDPR"
+  
+  - name: "Proff.se"
+    region: "EU"
+    type: "Business Directory"
+    email: "dataskydd@proff.se"
+    optOutUrl: "https://www.proff.se/dataskydd"
+    templateType: "GDPR"
+  
+  - name: "Eniro Privat"
+    region: "EU"
+    type: "Directory"
+    email: "dataskydd@eniro.com"
+    optOutUrl: "https://www.eniro.se/dataskydd"
+    templateType: "GDPR"
+  
+  - name: "Hitta Företag"
+    region: "EU"
+    type: "Business Directory"
+    email: "dataskydd@hitta.se"
+    optOutUrl: "https://www.hitta.se/dataskydd"
+    templateType: "GDPR"
+
+  # ============================================
+  # BELGIUM - Additional Brokers
+  # ============================================
+  
+  - name: "Centraal voor Kredieten aan Particulieren (CKP)"
+    region: "EU"
+    type: "Credit Bureau"
+    email: "privacy@ckp.be"
+    optOutUrl: "https://www.ckp.be/privacy"
+    templateType: "GDPR"
+  
+  - name: "Nationale Bank van België - CKP"
+    region: "EU"
+    type: "Credit Registry"
+    email: "privacy@nbb.be"
+    optOutUrl: "https://www.nbb.be/privacy"
+    templateType: "GDPR"
+  
+  - name: "Graydon Belgium"
+    region: "EU"
+    type: "Business Information"
+    email: "privacy@graydon.be"
+    optOutUrl: "https://www.graydon.be/privacy"
+    templateType: "GDPR"
+  
+  - name: "Creditsafe Belgium"
+    region: "EU"
+    type: "Business Information"
+    email: "privacy@creditsafe.be"
+    optOutUrl: "https://www.creditsafe.be/privacy"
+    templateType: "GDPR"
+  
+  - name: "Trends Business Information"
+    region: "EU"
+    type: "Business Information"
+    email: "privacy@trendstop.be"
+    optOutUrl: "https://www.trendstop.be/privacy"
+    templateType: "GDPR"
+  
+  - name: "Companyweb"
+    region: "EU"
+    type: "Business Directory"
+    email: "privacy@companyweb.be"
+    optOutUrl: "https://www.companyweb.be/privacy"
+    templateType: "GDPR"
+  
+  # ============================================
+  # AUSTRIA - Additional Brokers
+  # ============================================
+  
+  - name: "KSV1870"
+    region: "EU"
+    type: "Credit Bureau"
+    email: "datenschutz@ksv.at"
+    optOutUrl: "https://www.ksv.at/datenschutz"
+    templateType: "GDPR"
+  
+  - name: "CRIF Austria"
+    region: "EU"
+    type: "Credit Bureau"
+    email: "datenschutz@crif.at"
+    optOutUrl: "https://www.crif.at/datenschutz"
+    templateType: "GDPR"
+  
+  - name: "Creditreform Austria"
+    region: "EU"
+    type: "Business Information"
+    email: "datenschutz@creditreform.at"
+    optOutUrl: "https://www.creditreform.at/datenschutz"
+    templateType: "GDPR"
+  
+  - name: "Bisnode Austria"
+    region: "EU"
+    type: "Business Information"
+    email: "datenschutz@bisnode.at"
+    optOutUrl: "https://www.bisnode.at/datenschutz"
+    templateType: "GDPR"
+
+  - name: "Herold Business Data"
+    region: "EU"
+    type: "Business Directory"
+    email: "datenschutz@herold.at"
+    optOutUrl: "https://www.herold.at/datenschutz"
+    templateType: "GDPR"
+  
+  - name: "WKO Firmen A-Z"
+    region: "EU"
+    type: "Business Directory"
+    email: "datenschutz@wko.at"
+    optOutUrl: "https://www.wko.at/datenschutz"
+    templateType: "GDPR"
+  
+  # ============================================
+  # SWITZERLAND - Additional Brokers
+  # ============================================
+  
+  - name: "CRIF Bürgel Switzerland"
+    region: "EU"
+    type: "Credit Bureau"
+    email: "datenschutz@buergel.ch"
+    optOutUrl: "https://www.buergel.ch/datenschutz"
+    templateType: "GDPR"
+  
+  - name: "Intrum Justitia Switzerland"
+    region: "EU"
+    type: "Credit Bureau"
+    email: "datenschutz@intrum.ch"
+    optOutUrl: "https://www.intrum.ch/datenschutz"
+    templateType: "GDPR"
+  
+  - name: "Dun & Bradstreet Switzerland"
+    region: "EU"
+    type: "Business Information"
+    email: "datenschutz@dnb.ch"
+    optOutUrl: "https://www.dnb.ch/datenschutz"
+    templateType: "GDPR"
+  
+  - name: "Bisnode Switzerland"
+    region: "EU"
+    type: "Business Information"
+    email: "datenschutz@bisnode.ch"
+    optOutUrl: "https://www.bisnode.ch/datenschutz"
+    templateType: "GDPR"
+  
+  - name: "Creditreform Switzerland"
+    region: "EU"
+    type: "Business Information"
+    email: "datenschutz@creditreform.ch"
+    optOutUrl: "https://www.creditreform.ch/datenschutz"
+    templateType: "GDPR"
+  
+  - name: "Zefix (Swiss Commercial Register)"
+    region: "EU"
+    type: "Business Registry"
+    email: "info@zefix.ch"
+    optOutUrl: "https://www.zefix.ch/contact"
+    templateType: "GDPR"
+  
+  - name: "Moneyhouse"
+    region: "EU"
+    type: "Business Information"
+    email: "datenschutz@moneyhouse.ch"
+    optOutUrl: "https://www.moneyhouse.ch/datenschutz"
+    templateType: "GDPR"
+  
+  - name: "Local.ch"
+    region: "EU"
+    type: "Directory"
+    email: "datenschutz@local.ch"
+    optOutUrl: "https://www.local.ch/datenschutz"
+    templateType: "GDPR"
+
+  # ============================================
+  # DENMARK - Additional Brokers
+  # ============================================
+  
+  - name: "Experian Denmark"
+    region: "EU"
+    type: "Credit Bureau"
+    email: "databeskyttelse@experian.dk"
+    optOutUrl: "https://www.experian.dk/databeskyttelse"
+    templateType: "GDPR"
+  
+  - name: "Bisnode Denmark"
+    region: "EU"
+    type: "Business Information"
+    email: "databeskyttelse@bisnode.dk"
+    optOutUrl: "https://www.bisnode.dk/databeskyttelse"
+    templateType: "GDPR"
+  
+  - name: "Creditsafe Denmark"
+    region: "EU"
+    type: "Business Information"
+    email: "databeskyttelse@creditsafe.dk"
+    optOutUrl: "https://www.creditsafe.dk/databeskyttelse"
+    templateType: "GDPR"
+  
+  - name: "Virk.dk (CVR Register)"
+    region: "EU"
+    type: "Business Registry"
+    email: "cvr@erst.dk"
+    optOutUrl: "https://virk.dk/kontakt"
+    templateType: "GDPR"
+  
+  - name: "Proff.dk"
+    region: "EU"
+    type: "Business Directory"
+    email: "databeskyttelse@proff.dk"
+    optOutUrl: "https://www.proff.dk/databeskyttelse"
+    templateType: "GDPR"
+  
+  - name: "Krak.dk"
+    region: "EU"
+    type: "Directory"
+    email: "databeskyttelse@krak.dk"
+    optOutUrl: "https://www.krak.dk/databeskyttelse"
+    templateType: "GDPR"
+  
+  - name: "DBA.dk"
+    region: "EU"
+    type: "Classifieds"
+    email: "databeskyttelse@dba.dk"
+    optOutUrl: "https://www.dba.dk/databeskyttelse"
+    templateType: "GDPR"
+  
+  # ============================================
+  # NORWAY - Additional Brokers
+  # ============================================
+  
+  - name: "Bisnode Norway"
+    region: "EU"
+    type: "Business Information"
+    email: "personvern@bisnode.no"
+    optOutUrl: "https://www.bisnode.no/personvern"
+    templateType: "GDPR"
+  
+  - name: "Creditsafe Norway"
+    region: "EU"
+    type: "Business Information"
+    email: "personvern@creditsafe.no"
+    optOutUrl: "https://www.creditsafe.no/personvern"
+    templateType: "GDPR"
+  
+  - name: "Proff.no"
+    region: "EU"
+    type: "Business Directory"
+    email: "personvern@proff.no"
+    optOutUrl: "https://www.proff.no/personvern"
+    templateType: "GDPR"
+
+  - name: "Gulesider.no"
+    region: "EU"
+    type: "Directory"
+    email: "personvern@gulesider.no"
+    optOutUrl: "https://www.gulesider.no/personvern"
+    templateType: "GDPR"
+  
+  - name: "1881.no"
+    region: "EU"
+    type: "Directory"
+    email: "personvern@1881.no"
+    optOutUrl: "https://www.1881.no/personvern"
+    templateType: "GDPR"
+  
+  - name: "Finn.no"
+    region: "EU"
+    type: "Classifieds"
+    email: "personvern@finn.no"
+    optOutUrl: "https://www.finn.no/personvern"
+    templateType: "GDPR"
+  
+  # ============================================
+  # FINLAND - Additional Brokers
+  # ============================================
+  
+  - name: "Suomen Asiakastieto"
+    region: "EU"
+    type: "Credit Bureau"
+    email: "tietosuoja@asiakastieto.fi"
+    optOutUrl: "https://www.asiakastieto.fi/tietosuoja"
+    templateType: "GDPR"
+  
+  - name: "Bisnode Finland"
+    region: "EU"
+    type: "Business Information"
+    email: "tietosuoja@bisnode.fi"
+    optOutUrl: "https://www.bisnode.fi/tietosuoja"
+    templateType: "GDPR"
+  
+  - name: "Creditsafe Finland"
+    region: "EU"
+    type: "Business Information"
+    email: "tietosuoja@creditsafe.fi"
+    optOutUrl: "https://www.creditsafe.fi/tietosuoja"
+    templateType: "GDPR"
+  
+  - name: "Fonecta"
+    region: "EU"
+    type: "Directory"
+    email: "tietosuoja@fonecta.fi"
+    optOutUrl: "https://www.fonecta.fi/tietosuoja"
+    templateType: "GDPR"
+  
+  - name: "Eniro Finland"
+    region: "EU"
+    type: "Directory"
+    email: "tietosuoja@eniro.fi"
+    optOutUrl: "https://www.eniro.fi/tietosuoja"
+    templateType: "GDPR"
+  
+  # ============================================
+  # CZECH REPUBLIC - Additional Brokers
+  # ============================================
+  
+  - name: "CRIF Czech Republic"
+    region: "EU"
+    type: "Credit Bureau"
+    email: "ochrana.udaju@crif.cz"
+    optOutUrl: "https://www.crif.cz/ochrana-udaju"
+    templateType: "GDPR"
+  
+  - name: "Czech Credit Bureau"
+    region: "EU"
+    type: "Credit Bureau"
+    email: "info@creditbureau.cz"
+    optOutUrl: "https://www.creditbureau.cz/kontakt"
+    templateType: "GDPR"
+
+  - name: "Bisnode Czech Republic"
+    region: "EU"
+    type: "Business Information"
+    email: "ochrana.udaju@bisnode.cz"
+    optOutUrl: "https://www.bisnode.cz/ochrana-udaju"
+    templateType: "GDPR"
+  
+  - name: "Creditinfo Czech Republic"
+    region: "EU"
+    type: "Business Information"
+    email: "info@creditinfo.cz"
+    optOutUrl: "https://www.creditinfo.cz/kontakt"
+    templateType: "GDPR"
+  
+  - name: "Zlate Stranky (Golden Pages CZ)"
+    region: "EU"
+    type: "Directory"
+    email: "ochrana.udaju@zlatestranky.cz"
+    optOutUrl: "https://www.zlatestranky.cz/ochrana-udaju"
+    templateType: "GDPR"
+  
+  # ============================================
+  # GREECE - Additional Brokers
+  # ============================================
+  
+  - name: "Tiresias Bank Information Systems"
+    region: "EU"
+    type: "Credit Bureau"
+    email: "dpo@tiresias.gr"
+    optOutUrl: "https://www.tiresias.gr/privacy"
+    templateType: "GDPR"
+  
+  - name: "ICAP Group"
+    region: "EU"
+    type: "Business Information"
+    email: "dpo@icap.gr"
+    optOutUrl: "https://www.icap.gr/privacy"
+    templateType: "GDPR"
+  
+  - name: "Hellastat"
+    region: "EU"
+    type: "Business Information"
+    email: "info@hellastat.gr"
+    optOutUrl: "https://www.hellastat.gr/contact"
+    templateType: "GDPR"
+  
+  - name: "11888.gr"
+    region: "EU"
+    type: "Directory"
+    email: "dpo@11888.gr"
+    optOutUrl: "https://www.11888.gr/privacy"
+    templateType: "GDPR"
+  
+  # ============================================
+  # ROMANIA - Additional Brokers
+  # ============================================
+  
+  - name: "Biroul de Credit"
+    region: "EU"
+    type: "Credit Bureau"
+    email: "dpo@birouldecredit.ro"
+    optOutUrl: "https://www.birouldecredit.ro/protectia-datelor"
+    templateType: "GDPR"
+  
+  - name: "CITR (Centrala Incidentelor de Plati)"
+    region: "EU"
+    type: "Credit Registry"
+    email: "dpo@bnr.ro"
+    optOutUrl: "https://www.bnr.ro/Protectia-datelor"
+    templateType: "GDPR"
+
+  - name: "Coface Romania"
+    region: "EU"
+    type: "Business Information"
+    email: "dpo.romania@coface.com"
+    optOutUrl: "https://www.coface.ro/protectia-datelor"
+    templateType: "GDPR"
+  
+  - name: "Creditinfo Romania"
+    region: "EU"
+    type: "Business Information"
+    email: "office@creditinfo.ro"
+    optOutUrl: "https://www.creditinfo.ro/contact"
+    templateType: "GDPR"
+  
+  - name: "Pagini Aurii (Golden Pages RO)"
+    region: "EU"
+    type: "Directory"
+    email: "dpo@paginiaurii.ro"
+    optOutUrl: "https://www.paginiaurii.ro/protectia-datelor"
+    templateType: "GDPR"
+  
+  # ============================================
+  # HUNGARY - Additional Brokers
+  # ============================================
+  
+  - name: "BISZ (Bank & Biztosítási Információs Zrt.)"
+    region: "EU"
+    type: "Credit Bureau"
+    email: "adatvedelem@bisz.hu"
+    optOutUrl: "https://www.bisz.hu/adatvedelem"
+    templateType: "GDPR"
+  
+  - name: "Creditinfo Hungary"
+    region: "EU"
+    type: "Business Information"
+    email: "info@creditinfo.hu"
+    optOutUrl: "https://www.creditinfo.hu/kapcsolat"
+    templateType: "GDPR"
+  
+  - name: "Opten Kft"
+    region: "EU"
+    type: "Business Information"
+    email: "adatvedelem@opten.hu"
+    optOutUrl: "https://www.opten.hu/adatvedelem"
+    templateType: "GDPR"
+  
+  - name: "Arany Oldalak (Golden Pages HU)"
+    region: "EU"
+    type: "Directory"
+    email: "adatvedelem@aranyoldalak.hu"
+    optOutUrl: "https://www.aranyoldalak.hu/adatvedelem"
+    templateType: "GDPR"
+  
+  # ============================================
+  # LUXEMBOURG - Additional Brokers
+  # ============================================
+  
+  - name: "Lux-Credit"
+    region: "EU"
+    type: "Credit Bureau"
+    email: "dpo@lux-credit.lu"
+    optOutUrl: "https://www.lux-credit.lu/protection-donnees"
+    templateType: "GDPR"
+  
+  - name: "Dun & Bradstreet Luxembourg"
+    region: "EU"
+    type: "Business Information"
+    email: "dpo@dnb.lu"
+    optOutUrl: "https://www.dnb.lu/protection-donnees"
+    templateType: "GDPR"

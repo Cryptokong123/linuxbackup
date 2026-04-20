@@ -1,0 +1,213 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id           Int      @id @default(autoincrement())
+  email        String   @unique
+  passwordHash String
+  username     String   @unique
+  arenaRank    String   @default("Bronze")
+  arenaTier    Int      @default(1)
+  clanName     String?
+  serverRegion String?
+  accountPower Int      @default(0)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  userChampions        UserChampion[]
+  teams                Team[]
+  dungeonProgress      DungeonProgress?
+  greatHallBonus       GreatHallBonus?
+  dataCorrectionRequests DataCorrectionRequest[]
+  inventoryItems       InventoryItem[]
+}
+
+model Champion {
+  id             Int      @id @default(autoincrement())
+  name           String   @unique
+  faction        String?
+  rarity         String?
+  affinity       String?
+  role           String?
+  baseHp         Int      @default(0)
+  baseAtk        Int      @default(0)
+  baseDef        Int      @default(0)
+  baseSpd        Int      @default(0)
+  baseCritRate   Float    @default(0)
+  baseCritDmg    Float    @default(0)
+  baseResistance Int      @default(0)
+  baseAccuracy   Int      @default(0)
+  imageUrl       String?
+  skills         Json     @default("[]")
+  ascensionBonuses Json   @default("{}")
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+
+  userChampions        UserChampion[]
+  dataCorrectionRequests DataCorrectionRequest[]
+}
+
+model UserChampion {
+  id             Int      @id @default(autoincrement())
+  userId         Int
+  championId     Int
+  starRank       Int      @default(6)
+  ascensionLevel Int      @default(0)
+  level          Int      @default(60)
+  masteries      Json     @default("{}")
+  blessingName   String?
+  blessingLevel  Int      @default(1)
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+
+  user      User       @relation(fields: [userId], references: [id], onDelete: Cascade)
+  champion  Champion   @relation(fields: [championId], references: [id])
+  artifacts Artifact[]
+  relic     Relic?
+}
+
+model Artifact {
+  id              Int      @id @default(autoincrement())
+  userChampionId  Int
+  slot            Int
+  setName         String?
+  quality         String?
+  artifactLevel   Int?     @default(0)
+  mainStat        String?
+  mainStatValue   Float?
+  substat1Name    String?
+  substat1Value   Float?
+  substat2Name    String?
+  substat2Value   Float?
+  substat3Name    String?
+  substat3Value   Float?
+  substat4Name    String?
+  substat4Value   Float?
+  // Glyphs — one per substat slot, boost the substat value
+  glyph1Type      String?  // stat name matching substat1
+  glyph1Level     Int?     @default(0)  // 1-6
+  glyph2Type      String?
+  glyph2Level     Int?     @default(0)
+  glyph3Type      String?
+  glyph3Level     Int?     @default(0)
+  glyph4Type      String?
+  glyph4Level     Int?     @default(0)
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  userChampion UserChampion @relation(fields: [userChampionId], references: [id], onDelete: Cascade)
+}
+
+// Relic — one per champion, separate from artifact slots
+model Relic {
+  id             Int      @id @default(autoincrement())
+  userChampionId Int      @unique
+  relicType      String?  // e.g. "Sword", "Shield", "Banner" — the relic category
+  rarity         String?  // Common/Uncommon/Rare/Epic/Legendary/Mythical
+  relicLevel     Int?     @default(1)  // 1-25
+  primaryStat    String?
+  primaryValue   Float?
+  substat1Name   String?
+  substat1Value  Float?
+  substat2Name   String?
+  substat2Value  Float?
+  substat3Name   String?
+  substat3Value  Float?
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+
+  userChampion UserChampion @relation(fields: [userChampionId], references: [id], onDelete: Cascade)
+}
+
+model Team {
+  id          Int      @id @default(autoincrement())
+  userId      Int
+  name        String
+  description String?
+  championIds Int[]
+  contentType String?
+  shareToken  String   @unique @default(uuid())
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model DungeonProgress {
+  id                  Int      @id @default(autoincrement())
+  userId              Int      @unique
+  dragon              Int      @default(0)
+  iceGolem            Int      @default(0)
+  spider              Int      @default(0)
+  fireKnight          Int      @default(0)
+  minotaur            Int      @default(0)
+  clanBossDifficulty  Int      @default(0)
+  hydraDifficulty     Int      @default(0)
+  demonLord           Int      @default(0)
+  sandDevil           Int      @default(0)
+  ironTwins           Int      @default(0)
+  createdAt           DateTime @default(now())
+  updatedAt           DateTime @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model GreatHallBonus {
+  id         Int      @id @default(autoincrement())
+  userId     Int      @unique
+  hp         Int      @default(0)
+  atk        Int      @default(0)
+  def        Int      @default(0)
+  spd        Int      @default(0)
+  critRate   Int      @default(0)
+  critDmg    Int      @default(0)
+  resistance Int      @default(0)
+  accuracy   Int      @default(0)
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model DataCorrectionRequest {
+  id          Int      @id @default(autoincrement())
+  championId  Int
+  userId      Int?
+  description String
+  status      String   @default("pending")
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  champion Champion @relation(fields: [championId], references: [id])
+  user     User?    @relation(fields: [userId], references: [id])
+}
+
+model InventoryItem {
+  id             Int      @id @default(autoincrement())
+  userId         Int
+  slotLabel      String
+  slot           Int
+  setName        String?
+  quality        String?
+  artifactLevel  Int?     @default(0)
+  mainStat       String?
+  mainStatValue  Float?
+  substat1Name   String?
+  substat1Value  Float?
+  substat2Name   String?
+  substat2Value  Float?
+  substat3Name   String?
+  substat3Value  Float?
+  substat4Name   String?
+  substat4Value  Float?
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+}

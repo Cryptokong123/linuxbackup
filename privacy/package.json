@@ -1,0 +1,42 @@
+{
+  "name": "privacy-remover-temp",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "@azure/msal-node": "^5.0.4",
+    "@clerk/nextjs": "^6.37.4",
+    "@prisma/adapter-pg": "^7.4.0",
+    "@prisma/client": "^7.4.0",
+    "@types/imap": "^0.8.43",
+    "googleapis": "^171.4.0",
+    "imap": "^0.8.19",
+    "mailparser": "^3.9.3",
+    "next": "16.1.6",
+    "nodemailer": "^8.0.1",
+    "pg": "^8.18.0",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "simple-parser": "^0.0.0",
+    "svix": "^1.85.0",
+    "yaml": "^2.8.2"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/nodemailer": "^7.0.10",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.1.6",
+    "prisma": "^7.4.0",
+    "tailwindcss": "^4",
+    "tsx": "^4.21.0",
+    "typescript": "^5"
+  }
+}

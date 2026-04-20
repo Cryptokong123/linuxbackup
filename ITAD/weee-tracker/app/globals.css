@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+    border-color: #e5e7eb;
+  }
+  body {
+    background-color: #ffffff;
+    color: #0f172a;
+  }
+}

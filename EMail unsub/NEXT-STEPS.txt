@@ -1,0 +1,261 @@
+# InboxNuke - Next Steps
+
+## ✅ COMPLETED
+- [x] Project structure setup (monorepo with API + Web)
+- [x] Docker environment (PostgreSQL + API + Web)
+- [x] Database schema with Prisma
+- [x] Clerk authentication integration
+- [x] Landing page with scroll animations
+- [x] Pricing page with correct tiers
+- [x] Legal pages (Privacy Policy, Terms, Contact)
+- [x] Basic dashboard structure
+- [x] Updated pricing to match MVP (3/day free, 50/day basic, unlimited pro)
+
+## 🚀 IMMEDIATE NEXT STEPS (MVP Core Features)
+
+### 1. Database Migration
+**Priority: HIGH**
+```bash
+cd apps/api
+npx prisma migrate dev --name update-pricing-and-daily-limits
+```
+This will apply the schema changes (daily limits, streaks, etc.)
+
+### 2. Gmail OAuth Integration
+**Priority: HIGH**
+- [ ] Set up Google Cloud Project
+- [ ] Enable Gmail API
+- [ ] Create OAuth 2.0 credentials
+- [ ] Add credentials to `.env` files
+- [ ] Build "Connect Gmail" button on dashboard
+- [ ] Implement OAuth flow (popup → grant permission → save tokens)
+- [ ] Store encrypted OAuth tokens in database
+
+**Files to create/modify:**
+- `apps/api/src/services/gmail.service.ts` - Gmail API integration
+- `apps/api/src/routes/email-accounts.routes.ts` - Connect/disconnect endpoints
+- `apps/web/src/app/dashboard/page.tsx` - Add "Connect Gmail" button
+
+### 3. Email Scanning Feature
+**Priority: HIGH**
+- [ ] Build "Scan Inbox" functionality
+- [ ] Fetch last 90 days of emails via Gmail API
+- [ ] Extract List-Unsubscribe headers
+- [ ] Group by sender email
+- [ ] Count emails per sender
+- [ ] Keep last 2-3 subject lines
+- [ ] Return aggregated list (no email storage!)
+
+**Files to create:**
+- `apps/api/src/services/email-scanner.service.ts`
+- `apps/api/src/routes/scan.routes.ts`
+- `apps/web/src/app/dashboard/scan-results/page.tsx`
+
+### 4. Unsubscribe Feature
+**Priority: HIGH**
+- [ ] Parse List-Unsubscribe headers
+- [ ] Handle HTTPS unsubscribe (POST/GET)
+- [ ] Handle mailto unsubscribe
+- [ ] Rate limiting (150ms between requests)
+- [ ] Track success/failure
+- [ ] Save to UnsubscribeRecord table
+- [ ] Increment daily usage counter
+
+**Files to create:**
+- `apps/api/src/services/unsubscribe.service.ts`
+- `apps/api/src/routes/unsubscribe.routes.ts`
+
+### 5. Daily Limit Enforcement
+**Priority: HIGH**
+- [ ] Check user's tier before unsubscribe
+- [ ] Check daily usage count
+- [ ] Block if limit reached
+- [ ] Show upgrade modal on frontend
+- [ ] Reset counter at midnight UTC (cron job)
+- [ ] Update streak tracking
+
+**Files to create:**
+- `apps/api/src/services/usage-tracker.service.ts`
+- `apps/api/src/jobs/daily-reset.job.ts` (cron)
+
+### 6. Stripe Payment Integration
+**Priority: MEDIUM**
+- [ ] Set up Stripe account
+- [ ] Create products/prices in Stripe
+- [ ] Add Stripe keys to `.env`
+- [ ] Build checkout flow
+- [ ] Handle webhooks (payment success, subscription cancelled)
+- [ ] Update user tier in database
+- [ ] Build "Manage Subscription" link (Stripe portal)
+
+**Files to create:**
+- `apps/api/src/services/stripe.service.ts`
+- `apps/api/src/routes/stripe.routes.ts`
+- `apps/api/src/webhooks/stripe.webhook.ts`
+
+### 7. Dashboard UI Improvements
+**Priority: MEDIUM**
+- [ ] Show daily usage progress bar
+- [ ] Show streak counter (🔥 5 day streak!)
+- [ ] List connected email accounts
+- [ ] "Scan Now" button per account
+- [ ] "View History" button
+- [ ] "Add Email Account" button (check tier limits)
+
+### 8. Scan Results Page
+**Priority: MEDIUM**
+- [ ] Display list of senders
+- [ ] Show email count per sender
+- [ ] Show recent subject lines
+- [ ] Checkboxes for bulk selection
+- [ ] "Select All" button
+- [ ] "Unsubscribe from Selected" button
+- [ ] Search/filter functionality
+- [ ] Sort options (most emails, alphabetical, recent)
+
+### 9. Unsubscribe History Page
+**Priority: LOW**
+- [ ] List all past unsubscribes
+- [ ] Filter by date, email account, success/failure
+- [ ] Export to CSV button
+- [ ] Pagination
+
+### 10. Analytics Dashboard
+**Priority: LOW**
+- [ ] Total unsubscribes (all time)
+- [ ] Unsubscribes this month
+- [ ] Current streak / longest streak
+- [ ] Charts (bar chart, pie chart)
+
+## 🔧 TECHNICAL SETUP NEEDED
+
+### Google Cloud Setup
+1. Go to https://console.cloud.google.com
+2. Create new project "InboxNuke"
+3. Enable Gmail API
+4. Create OAuth 2.0 credentials
+5. Add authorized redirect URIs:
+   - http://localhost:3000/api/auth/gmail/callback
+   - https://yourdomain.com/api/auth/gmail/callback
+6. Copy Client ID and Client Secret to `.env`
+
+### Stripe Setup
+1. Go to https://dashboard.stripe.com
+2. Create products:
+   - Basic Monthly ($2.99/month)
+   - Basic Yearly ($29/year)
+   - Pro Monthly ($5.99/month)
+   - Pro Yearly ($59/year)
+3. Copy API keys to `.env`
+4. Set up webhook endpoint: `/api/webhooks/stripe`
+
+### Environment Variables Needed
+```bash
+# apps/api/.env
+GOOGLE_CLIENT_ID=your_google_client_id
+GOOGLE_CLIENT_SECRET=your_google_client_secret
+GOOGLE_REDIRECT_URI=http://localhost:3000/api/auth/gmail/callback
+
+STRIPE_SECRET_KEY=sk_test_...
+STRIPE_WEBHOOK_SECRET=whsec_...
+STRIPE_BASIC_MONTHLY_PRICE_ID=price_...
+STRIPE_BASIC_YEARLY_PRICE_ID=price_...
+STRIPE_PRO_MONTHLY_PRICE_ID=price_...
+STRIPE_PRO_YEARLY_PRICE_ID=price_...
+
+# apps/web/.env.local
+NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY=pk_test_...
+```
+
+## 📋 TESTING CHECKLIST
+
+Before launch, test:
+- [ ] Sign up flow
+- [ ] Connect Gmail account
+- [ ] Scan inbox (test with your own Gmail)
+- [ ] Unsubscribe from 1 sender
+- [ ] Unsubscribe from multiple senders
+- [ ] Hit daily limit (free tier)
+- [ ] Upgrade to Basic
+- [ ] Upgrade to Pro
+- [ ] Cancel subscription
+- [ ] Disconnect email account
+- [ ] View history
+- [ ] Export CSV
+- [ ] Mobile responsiveness
+- [ ] All email providers (Gmail, Outlook, Yahoo, iCloud, IMAP)
+
+## 🚀 DEPLOYMENT
+
+When ready to deploy:
+1. Set up production database (PostgreSQL on Railway/Render/Supabase)
+2. Deploy API (Railway/Render/Fly.io)
+3. Deploy Web (Vercel/Netlify)
+4. Update Clerk to production keys
+5. Update Stripe to production keys
+6. Update Google OAuth redirect URIs
+7. Set up domain + SSL
+8. Test everything in production
+
+## 📝 RECOMMENDED ORDER
+
+**Week 1: Core Functionality**
+1. Database migration
+2. Gmail OAuth integration
+3. Email scanning
+4. Basic unsubscribe
+
+**Week 2: Limits & Payments**
+5. Daily limit enforcement
+6. Stripe integration
+7. Dashboard improvements
+
+**Week 3: Polish & Testing**
+8. Scan results page
+9. History page
+10. Analytics
+11. Full testing
+
+## 🎯 MVP LAUNCH CRITERIA
+
+Ready to launch when:
+- ✅ Users can sign up
+- ✅ Users can connect Gmail
+- ✅ Users can scan inbox
+- ✅ Users can unsubscribe (respecting daily limits)
+- ✅ Users can upgrade/downgrade
+- ✅ Payments work (Stripe)
+- ✅ Daily limits reset at midnight
+- ✅ Mobile responsive
+- ✅ Privacy policy + terms live
+- ✅ No major bugs
+
+---
+
+**Current Status:** Frontend complete, backend needs core features built.
+**Next Action:** Run database migration, then start Gmail OAuth integration.
+
+## 🔧 DOCKER COMMANDS
+
+```bash
+# View logs
+sudo docker compose logs -f
+
+# Stop app
+sudo docker compose down
+
+# Start app
+sudo docker compose up -d
+
+# Rebuild after changes
+sudo docker compose up --build -d
+
+# Check status
+sudo docker compose ps
+```
+
+## 🌐 ACCESS POINTS
+
+- Web App: http://localhost:3000
+- API: http://localhost:3001
+- Database: localhost:5432

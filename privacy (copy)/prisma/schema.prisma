@@ -1,0 +1,222 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id                 String              @id @default(cuid())
+  clerkUserId        String              @unique
+  email              String              @unique
+  subscriptionTier   SubscriptionTier    @default(FREE)
+  subscriptionStatus SubscriptionStatus  @default(active)
+  stripeCustomerId   String?
+  createdAt          DateTime            @default(now())
+  updatedAt          DateTime            @updatedAt
+  
+  profiles           PrivacyProfile[]
+  removalRecords     BrokerRemovalRecord[]
+  notifications      UserNotification[]
+  scheduledJobs      ScheduledJob[]
+  actions            UserAction[]
+  preferences        NotificationPreferences?
+  
+  @@index([clerkUserId])
+  @@index([email])
+}
+
+enum SubscriptionTier {
+  FREE
+  BASIC
+  PRIORITY
+}
+
+enum SubscriptionStatus {
+  active
+  canceled
+  past_due
+}
+
+model PrivacyProfile {
+  id                String   @id @default(cuid())
+  userId            String
+  encryptedData     String   @db.Text
+  completenessScore Int      @default(0)
+  createdAt         DateTime @default(now())
+  updatedAt         DateTime @updatedAt
+  
+  user              User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  
+  @@index([userId])
+}
+
+model DataBroker {
+  id              String   @id @default(cuid())
+  name            String
+  category        String
+  region          Region
+  contactEmail    String
+  removalUrl      String?
+  templateType    TemplateType
+  eraserSourceId  String   @unique
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+  
+  removalRecords  BrokerRemovalRecord[]
+  
+  @@index([region])
+  @@index([category])
+}
+
+enum Region {
+  US
+  UK
+  EU
+}
+
+enum TemplateType {
+  GDPR
+  CCPA
+  GENERIC
+}
+
+model BrokerRemovalRecord {
+  id                 String            @id @default(cuid())
+  userId             String
+  brokerId           String
+  status             RemovalStatus     @default(pending)
+  requestSentAt      DateTime?
+  responseReceivedAt DateTime?
+  responseCategory   ResponseCategory?
+  scanNumber         Int               @default(1)
+  emailContentHash   String
+  responseBody       String?           @db.Text
+  createdAt          DateTime          @default(now())
+  updatedAt          DateTime          @updatedAt
+  
+  user               User              @relation(fields: [userId], references: [id], onDelete: Cascade)
+  broker             DataBroker        @relation(fields: [brokerId], references: [id])
+  actions            UserAction[]
+  
+  @@index([userId])
+  @@index([brokerId])
+  @@index([status])
+  @@index([scanNumber])
+}
+
+enum RemovalStatus {
+  pending
+  sent
+  completed
+  needs_action
+  rejected
+  failed
+}
+
+enum ResponseCategory {
+  auto_removed
+  needs_action
+  requires_id
+  requires_form
+  confirmation_link
+  rejected
+  no_data_found
+}
+
+model UserAction {
+  id               String     @id @default(cuid())
+  userId           String
+  removalRecordId  String
+  type             ActionType
+  description      String
+  url              String?
+  priority         Priority   @default(medium)
+  completed        Boolean    @default(false)
+  completedAt      DateTime?
+  createdAt        DateTime   @default(now())
+  
+  user             User       @relation(fields: [userId], references: [id], onDelete: Cascade)
+  removalRecord    BrokerRemovalRecord @relation(fields: [removalRecordId], references: [id], onDelete: Cascade)
+  
+  @@index([userId])
+  @@index([completed])
+}
+
+enum ActionType {
+  confirmation_link
+  web_form
+  id_verification
+}
+
+enum Priority {
+  high
+  medium
+  low
+}
+
+model UserNotification {
+  id        String           @id @default(cuid())
+  userId    String
+  type      NotificationType
+  title     String
+  message   String           @db.Text
+  read      Boolean          @default(false)
+  createdAt DateTime         @default(now())
+  
+  user      User             @relation(fields: [userId], references: [id], onDelete: Cascade)
+  
+  @@index([userId])
+  @@index([read])
+}
+
+enum NotificationType {
+  removal_confirmed
+  action_needed
+  rescan_complete
+  payment_failed
+}
+
+model ScheduledJob {
+  id          String    @id @default(cuid())
+  userId      String
+  jobType     JobType
+  scheduledFor DateTime
+  status      JobStatus @default(pending)
+  createdAt   DateTime  @default(now())
+  executedAt  DateTime?
+  
+  user        User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  
+  @@index([userId])
+  @@index([scheduledFor])
+  @@index([status])
+}
+
+enum JobType {
+  rescan
+}
+
+enum JobStatus {
+  pending
+  running
+  completed
+  failed
+}
+
+model NotificationPreferences {
+  id                    String  @id @default(cuid())
+  userId                String  @unique
+  emailRemovalConfirmed Boolean @default(true)
+  emailActionNeeded     Boolean @default(true)
+  emailRescanComplete   Boolean @default(true)
+  emailWeeklyDigest     Boolean @default(true)
+  inAppNotifications    Boolean @default(true)
+  
+  user                  User    @relation(fields: [userId], references: [id], onDelete: Cascade)
+}

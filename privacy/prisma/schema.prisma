@@ -1,0 +1,288 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model BrokerRemovalRecord {
+  id                 String            @id
+  userId             String
+  brokerId           String
+  status             RemovalStatus     @default(pending)
+  requestSentAt      DateTime?
+  responseReceivedAt DateTime?
+  responseCategory   ResponseCategory?
+  scanNumber         Int               @default(1)
+  emailContentHash   String
+  responseBody       String?
+  unsubscribedAt     DateTime?         // When user manually unsubscribed
+  createdAt          DateTime          @default(now())
+  updatedAt          DateTime
+  lastResponseAt     DateTime?
+  requestEmailId     String?
+  requestSentFrom    String?
+  responseCount      Int               @default(0)
+  DataBroker         DataBroker        @relation(fields: [brokerId], references: [id])
+  User               User              @relation(fields: [userId], references: [id], onDelete: Cascade)
+  EmailMessage       EmailMessage[]
+  UserAction         UserAction[]
+
+  @@index([brokerId])
+  @@index([scanNumber])
+  @@index([status])
+  @@index([userId])
+}
+
+model DataBroker {
+  id                  String                @id
+  name                String
+  category            String
+  region              Region
+  contactEmail        String
+  removalUrl          String?
+  templateType        TemplateType
+  eraserSourceId      String                @unique
+  createdAt           DateTime              @default(now())
+  updatedAt           DateTime
+  BrokerRemovalRecord BrokerRemovalRecord[]
+
+  @@index([category])
+  @@index([region])
+}
+
+model EmailMessage {
+  id                  String               @id
+  userId              String
+  removalRecordId     String?
+  brokerId            String?
+  messageId           String               @unique
+  inReplyTo           String?
+  references          String?
+  subject             String
+  fromAddress         String
+  fromName            String?
+  toAddress           String
+  receivedAt          DateTime
+  bodyText            String
+  bodyHtml            String?
+  isRead              Boolean              @default(false)
+  isProcessed         Boolean              @default(false)
+  direction           EmailDirection       @default(received)
+  responseCategory    ResponseCategory?
+  extractedActions    Json?
+  createdAt           DateTime             @default(now())
+  BrokerRemovalRecord BrokerRemovalRecord? @relation(fields: [removalRecordId], references: [id])
+  User                User                 @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([brokerId])
+  @@index([direction])
+  @@index([isRead])
+  @@index([receivedAt])
+  @@index([removalRecordId])
+  @@index([userId])
+}
+
+model NotificationPreferences {
+  id                    String  @id
+  userId                String  @unique
+  emailRemovalConfirmed Boolean @default(true)
+  emailActionNeeded     Boolean @default(true)
+  emailRescanComplete   Boolean @default(true)
+  emailWeeklyDigest     Boolean @default(true)
+  inAppNotifications    Boolean @default(true)
+  User                  User    @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model PrivacyProfile {
+  id                String   @id
+  userId            String
+  encryptedData     String
+  encryptionSalt    String   // Salt for password-based encryption
+  completenessScore Int      @default(0)
+  createdAt         DateTime @default(now())
+  updatedAt         DateTime
+  User              User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+}
+
+model ScheduledJob {
+  id           String    @id
+  userId       String
+  jobType      JobType
+  scheduledFor DateTime
+  status       JobStatus @default(pending)
+  createdAt    DateTime  @default(now())
+  executedAt   DateTime?
+  User         User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([scheduledFor])
+  @@index([status])
+  @@index([userId])
+}
+
+model User {
+  id                      String                   @id
+  clerkUserId             String                   @unique
+  email                   String                   @unique
+  subscriptionTier        SubscriptionTier         @default(FREE)
+  subscriptionStatus      SubscriptionStatus       @default(active)
+  stripeCustomerId        String?
+  createdAt               DateTime                 @default(now())
+  updatedAt               DateTime
+  BrokerRemovalRecord     BrokerRemovalRecord[]
+  EmailMessage            EmailMessage[]
+  NotificationPreferences NotificationPreferences?
+  PrivacyProfile          PrivacyProfile[]
+  ScheduledJob            ScheduledJob[]
+  UserAction              UserAction[]
+  UserNotification        UserNotification[]
+  EmailConnection         EmailConnection[]
+
+  @@index([clerkUserId])
+  @@index([email])
+}
+
+model UserAction {
+  id                  String              @id
+  userId              String
+  removalRecordId     String
+  type                ActionType
+  description         String
+  url                 String?
+  priority            Priority            @default(medium)
+  completed           Boolean             @default(false)
+  completedAt         DateTime?
+  createdAt           DateTime            @default(now())
+  BrokerRemovalRecord BrokerRemovalRecord @relation(fields: [removalRecordId], references: [id], onDelete: Cascade)
+  User                User                @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([completed])
+  @@index([userId])
+}
+
+model UserNotification {
+  id        String           @id
+  userId    String
+  type      NotificationType
+  title     String
+  message   String
+  read      Boolean          @default(false)
+  createdAt DateTime         @default(now())
+  User      User             @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([read])
+  @@index([userId])
+}
+
+model EmailConnection {
+  id                String            @id
+  userId            String
+  provider          EmailProvider
+  email             String
+  isActive          Boolean           @default(true)
+  accessToken       String?           // Encrypted OAuth access token
+  refreshToken      String?           // Encrypted OAuth refresh token
+  tokenExpiresAt    DateTime?
+  imapHost          String?           // For IMAP connections
+  imapPort          Int?
+  smtpHost          String?           // For SMTP connections
+  smtpPort          Int?
+  encryptedPassword String?           // For IMAP/SMTP app passwords
+  encryptionSalt    String?           // Salt for user-based encryption
+  lastSyncAt        DateTime?
+  createdAt         DateTime          @default(now())
+  updatedAt         DateTime          @updatedAt
+  User              User              @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, email])
+  @@index([userId])
+  @@index([provider])
+}
+
+enum ActionType {
+  confirmation_link
+  web_form
+  id_verification
+}
+
+enum EmailDirection {
+  sent
+  received
+}
+
+enum JobStatus {
+  pending
+  running
+  completed
+  failed
+}
+
+enum JobType {
+  rescan
+}
+
+enum NotificationType {
+  removal_confirmed
+  action_needed
+  rescan_complete
+  payment_failed
+}
+
+enum Priority {
+  high
+  medium
+  low
+}
+
+enum Region {
+  US
+  UK
+  EU
+}
+
+enum RemovalStatus {
+  pending
+  sent
+  completed
+  needs_action
+  rejected
+  failed
+}
+
+enum ResponseCategory {
+  auto_removed
+  needs_action
+  requires_id
+  requires_form
+  confirmation_link
+  rejected
+  no_data_found
+}
+
+enum SubscriptionStatus {
+  active
+  canceled
+  past_due
+}
+
+enum SubscriptionTier {
+  FREE
+  BASIC
+  PRIORITY
+}
+
+enum TemplateType {
+  GDPR
+  CCPA
+  GENERIC
+}
+
+enum EmailProvider {
+  GOOGLE
+  MICROSOFT
+  YAHOO
+  IMAP_SMTP
+}
